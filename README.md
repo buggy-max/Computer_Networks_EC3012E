@@ -29,11 +29,13 @@ This project requires a Linux-based operating system, such as:
 #### Debian/Ubuntu:
 ```bash
 dsudo apt update
-dsudo apt install build-essential```
+dsudo apt install build-essential
+```
 
 #### Fedora:
 ```bash
-dsudo dnf install gcc```
+dsudo dnf install gcc
+```
 
 ## 📂 Project Structure
 ```
