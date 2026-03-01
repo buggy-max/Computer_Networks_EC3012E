@@ -47,9 +47,13 @@ dsudo dnf install gcc
 ## ⚙️ How to Compile
 Open a terminal in the project directory and run:
 ### Compile Server
-gcc server.c -o server 
+```
+gcc server.c -o server
+```
 ### Compile Client
+```
 gcc client.c -o client 
+```
 This will generate two executable files: `server` and `client`.
 ## ▶️ How to Run  
 ### Step 1: Start the Server 
@@ -58,14 +62,16 @@ the server will start and wait for a message from the client.
 ### Step 2: Run the Client (In a New Terminal) 
 ```bash ./client ```
 available output:
+```
 > **Server Output:**
 > Hello message sent.
 > Hello from server.
 > **Client Output:**
 > Hello message sent.
-the expected output is shown above.
+```
+The expected output is shown above.
 ## 🌐 How It Works 
-here's an overview of how the communication occurs:
+Here's an overview of how the communication occurs:
 a. The server creates a UDP socket.
 b. It binds to port 8080.
 c. The client sends a message using `sendto()`.
@@ -74,7 +80,7 @@ e. The server sends a response back to the client.
 highlights of key system calls used include:
 definition of functions: `socket()`, `bind()`, `sendto()`, `recvfrom()`.
 ## ⚠️ Important Notes 
-to ensure proper operation:
+To ensure proper operation:
 a. Both programs must use the same PORT number.
 b. Ensure port 8080 is not already in use.
 c. If testing on the same machine, communication happens via localhost.
