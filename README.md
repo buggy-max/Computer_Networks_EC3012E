@@ -79,11 +79,3 @@ a. Both programs must use the same PORT number.
 b. Ensure port 8080 is not already in use.
 c. If testing on the same machine, communication happens via localhost.
 d. Firewall rules may block UDP traffic on some systems.
-## 🛠 Troubleshooting 
-in case you see "bind failed":
-sure that:
-a. No other program is using port 8080,
-b. You are not running multiple servers,
-c. check port usage with:
-sudo lsof -i :8080,
-and review your setup accordingly.s
